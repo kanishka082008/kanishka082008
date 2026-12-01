@@ -22,6 +22,7 @@ Building my foundation in programming, problem-solving, and software development
 - 🐍 Familiar with Python fundamentals.
 - ⚙️ Have a strong foundation in C programming.
 - 🌐 Exploring web development and modern technologies.
+- 🗄️ Familiar with SQL basics and relational databases.
 - 🚀 Interested in building practical projects and improving my problem-solving skills.
 - 🎯 Working towards becoming industry-ready and gaining real-world software development experience.
 
@@ -37,6 +38,7 @@ Building my foundation in programming, problem-solving, and software development
 | Python | Basic knowledge |
 | Java | Currently learning |
 | JavaScript | Exploring |
+| SQL | Basic knowledge |
 
 ### Web Development
 
